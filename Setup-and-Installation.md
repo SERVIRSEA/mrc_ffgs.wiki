@@ -46,6 +46,12 @@
    ***Note: If you don't have PostgreSQL installed, you can follow the official documents to install PostgreSQL - 
    https://www.postgresql.org/download/. 
 
+7. ** Install Bootstrap and Font Awesome**
+   ```bash
+   bower install . 
+```
+**Note:** Before installing, ensure you have installed node js and bower. If you don't have one, you can follow [nvm] (https://github.com/nvm-sh/nvm) to install node js on your machine, and after installing node js, run this command `npm install -g bower` to install bower.
+
 8. **Run development server**
    ```bash
    # change dir 
@@ -53,6 +59,4 @@
    python3 manage.py makemigrations
    python3 manage.py migrate
    python manage.py runserver
-
-
-
+```

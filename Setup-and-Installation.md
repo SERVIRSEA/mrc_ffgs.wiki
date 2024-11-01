@@ -39,18 +39,25 @@
    ***Note: If you face any issues related to the version, you can use the conda environment instead of the Python virtual environment to 
    avoid version conflicts.
 
-5. **Create a settings.py at mrc_ffgs/ffgs/ and add configuration to the settings file. You can follow the example settings.py file which comes as a default when installing Django from scratch**
+5. **Configure settings file** 
+   
+   Create a settings.py at mrc_ffgs/ffgs/ and add configuration to the settings file. You can follow the example settings.py file which 
+   comes as a default when installing Django from scratch.
 
 6. **Create PostgreSQL database**
-   Create a PostgreSQL database for the Django backend and add the database credentials in the settings.py file if you want to use PostgreSQL else if you want to use the default SQL skip this step.
+
+   Create a PostgreSQL database for the Django backend and add the database credentials in the settings.py file if you want to use 
+   PostgreSQL else if you want to use the default SQL skip this step.
    ***Note: If you don't have PostgreSQL installed, you can follow the official documents to install PostgreSQL - 
    https://www.postgresql.org/download/. 
 
-7. ** Install Bootstrap and Font Awesome**
+7. **Install Bootstrap and Font Awesome**
    ```bash
    bower install . 
-```
-**Note:** Before installing, ensure you have installed node js and bower. If you don't have one, you can follow [nvm] (https://github.com/nvm-sh/nvm) to install node js on your machine, and after installing node js, run this command `npm install -g bower` to install bower.
+   ```
+   **Note:** Before installing, ensure you have installed node js and bower. If you don't have one, you can follow [nvm] 
+   (https://github.com/nvm-sh/nvm) to install node js on your machine, and after installing node js, run this command `npm install -g bower` 
+   to install the bower.
 
 8. **Run development server**
    ```bash
@@ -59,4 +66,4 @@
    python3 manage.py makemigrations
    python3 manage.py migrate
    python manage.py runserver
-```
+  ```
